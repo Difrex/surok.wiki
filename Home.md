@@ -1,1 +1,2 @@
-* Main config file: 
+* [Main config file](https://github.com/Difrex/surok/wiki/Main-config-file)
+* [App config file](https://github.com/Difrex/surok/wiki/App-config-file)
