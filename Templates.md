@@ -10,21 +10,25 @@ Surok using Jinja2 for templates. [Jinja2 documentation](http://jinja.pocoo.org/
      "nginx": [
          {
           "name": "nginx.testing-kl92-s0.marathon.mesos.",
-          "port": "31200"
+          "port": "31200",
+          "ip": ["10.10.10.1"]
          },
          {
           "name": "nginx.testing-kl123-s1.marathon.mesos.",
-          "port": "32230"
+          "port": "32230",
+          "ip": ["10.10.10.2"]
          }
       ],
       "emailsender": [
          {
           "name": "emailsender.testing-kl92-s0.marathon.mesos.",
-          "port": "31201"
+          "port": "31201",
+          "ip": ["10.10.10.1"]
          },
          {
           "name": "emailsender.testing-kl123-s1.marathon.mesos.",
-          "port": "32232"
+          "port": "32232",
+          "ip": ["10.10.10.1"]
          }
       ],
      "service-with-defined-ports": {
