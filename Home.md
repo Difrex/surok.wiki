@@ -5,6 +5,8 @@
     - [Templates](https://github.com/Difrex/surok/wiki/Templates)
   - **Usage**
     - [Use Surok with supervisord](https://github.com/Difrex/surok/wiki/Use-Surok-with-supervisord)
+- **Contributing**
+  * [How to contribute](https://github.com/Difrex/surok/wiki/Contributing)
 - **Authors**
   * Denis Zheleztsov <difrex.punk@gmail.com>
   * Denis Ryabyy <vv1r0x@gmail.com>
